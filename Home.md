@@ -11,8 +11,8 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Tim: 11.2
+##### Ime tima: Bumbari
 
 ##### Nastavnik: Vlado Sruk
 
