@@ -9,7 +9,8 @@
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+
+# HomeFix
 
 ##### Tim: 11.2
 ##### Ime tima: Bumbari
