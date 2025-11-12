@@ -6,20 +6,30 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 8. listopada 2025.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * uspostavljena WhatsApp grupa tima
+> * napravljen projektni repozitorij, dodani članovi tima
+> * odabir tehnologija
+
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 15. listopada 2025.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić(online)
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * odabir imena tima - Bumbari
+> * postavljeni zadaci timu:
+>> * modeliranje baze podataka
+>> * oauth2 google auth 
+>> * kreiranje procesa registracije
+>> * 1. i 2. poglavlje dokumentacije
+
+3. sastanak
+* Datum: u ovom formatu: 22. listopada 2025.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić(online)
+* Teme sastanka:
+> * diskusija o trenutnim nejasnoćama i pitanjima
+> * rasprava o napravljenom i funkcijskim zahtjevima
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
