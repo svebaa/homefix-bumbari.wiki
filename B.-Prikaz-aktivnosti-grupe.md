@@ -22,7 +22,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 >> * modeliranje baze podataka
 >> * oauth2 google auth 
 >> * kreiranje procesa registracije
->> * 1. i 2. poglavlje dokumentacije
+>> * prvo i drugo poglavlje dokumentacije
 
 3. sastanak
 * Datum: u ovom formatu: 22. listopada 2025.
