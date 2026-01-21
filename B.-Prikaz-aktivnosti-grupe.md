@@ -54,32 +54,31 @@ TO DO
 
 | Aktivnost | Svebor<br> Vasić | Gabriela<br> Perković  | Sara<br> Klarić      | Marko<br> Maslać     | Lovro<br> Milišić     | Jan<br> Klasić      |
 | ---- |:--------------------- |:------- |:---------- |:---------- |:---------- |:---------- |
-|  Upravljanje projektom | | | | | | |
-|  Opis projektnog zadatka | | | | | | |
-|  Funkcionalni zahtjevi    | | | | | | |
-|  Opis pojedinih obrazaca    | | | | | | |
-|  Dijagram obrazaca    | | | | | | |
-|  Sekvencijski dijagrami    | | | | | | |
-|  Opis ostalih zahtjeva    | | | | | | |
-|  Arhitektura i dizajn sustava    | | | | | | |
-|  Baza podataka    | | | | | | |
-|  Dijagram razreda    | | | | | | |
-|  Dijagram stanja    | | | | | | |
-|  Dijagram aktivnosti   | | | | | | |
-|  Dijagram komponenti    | | | | | | |
-|  Korištene tehnologije i alati   | | | | | | |
-|  Ispitivanje programskog rješenja   | | | | | | |
-|  Dijagram razmještaja   | | | | | | |
-|  Upute za puštanje u pogon   | | | | | | |
-|  Dnevnik sastajanja   | | | | | | |
-|  Zaključak i budući rad  | | | | | | |
-|  Popis literature   | | | | | | |
-|  Zaključak i budući rad   | | | | | | |
-|  Izrada prezentacije   | | | | | | |
-|  Učenje novih tehnologija   | | | | | | |
-|  Implementacija klijentske strane   | | | | | | |
-| Implementacije poslužiteljske strane | | | | | | |
-|  Postavljanje na server   | | | | | | |
+|  Upravljanje projektom | 20 | | | | | |
+|  Opis projektnog zadatka | 1 | | | 5 | | |
+|  Funkcionalni zahtjevi    | 2 | 2 | 2 | 12 | 2 | 2 |
+|  Opis pojedinih obrazaca    | | | | 5 | | |
+|  Dijagram obrazaca    | | | | 5 | | |
+|  Sekvencijski dijagrami    | | | | 5 | | |
+|  Opis ostalih zahtjeva    | | | | 5 | | |
+|  Arhitektura i dizajn sustava    | 2 | 2 | 2 | 5 | 2 | 2 |
+|  Baza podataka    | 10 | 20 | 20 | 2 | 2 | 2 |
+|  Dijagram razreda    | | | | 5 | | |
+|  Dijagram stanja    | | | | 5 | | |
+|  Dijagram aktivnosti   | | | | 5 | | |
+|  Dijagram komponenti    | | | | 5 | | |
+|  Korištene tehnologije i alati   | | | 5 | | | |
+|  Ispitivanje programskog rješenja   | 10 | | | | | |
+|  Dijagram razmještaja   | | | | 5 | | |
+|  Upute za puštanje u pogon   | 5 | | | | | |
+|  Dnevnik sastajanja   | | 1 | 1 | | | |
+|  Zaključak i budući rad  | | | 5 | | | |
+|  Popis literature   | 1 | | | | | |
+|  Izrada prezentacije   | | 2 | 2 | | | |
+|  Učenje novih tehnologija   | 5 | 10 | 10 | 2 | 20 | 15 |
+|  Implementacija klijentske strane   | 20 | 25 | 20 | | 25 | 20 |
+| Implementacije poslužiteljske strane | 20 | 25 | 20 | | 25 | 20 |
+|  Postavljanje na server   | 10 | | | | | |
 
 
 
