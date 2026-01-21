@@ -1,10 +1,7 @@
 TO DO 
 
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
 * Datum: 8. listopada 2025.
 * Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić
@@ -14,8 +11,8 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > * odabir tehnologija
 
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
-* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić(online)
+* Datum: 15. listopada 2025.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić
 * Teme sastanka:
 > * odabir imena tima - Bumbari
 > * postavljeni zadaci timu:
@@ -25,11 +22,27 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 >> * prvo i drugo poglavlje dokumentacije
 
 3. sastanak
-* Datum: u ovom formatu: 22. listopada 2025.
-* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić(online)
+* Datum: 22. listopada 2025.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić
 * Teme sastanka:
 > * diskusija o trenutnim nejasnoćama i pitanjima
 > * rasprava o napravljenom i funkcijskim zahtjevima
+
+4. sastanak
+* Datum: 3. prosinca 2025.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić
+* Teme sastanka:
+> * diskusija o izgledima platformi po ulogama
+> * dodijeljeni zadaci za izradu stranica za pregled kvarova predstavnika stanara, stanara i majstora
+
+5. sastanak
+* Datum: 7. siječnja 2026.
+* Prisustvovali: Jan Klasić, Gabriela Perković, Svebor Vasić, Marko Maslać, Sara Klarić, Lovro Milišić
+* Teme sastanka:
+> * diskusija o završnim poboljšanjima
+> * dodijeljeni zadaci za dotjerivanje aplikacije
+
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -39,37 +52,38 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
+| Aktivnost | Svebor<br> Vasić | Gabriela<br> Perković  | Sara<br> Klarić      | Marko<br> Maslać     | Lovro<br> Milišić     | Jan<br> Klasić      |
+| ---- |:--------------------- |:------- |:---------- |:---------- |:---------- |:---------- |
+|  Upravljanje projektom | | | | | | |
+|  Opis projektnog zadatka | | | | | | |
+|  Funkcionalni zahtjevi    | | | | | | |
+|  Opis pojedinih obrazaca    | | | | | | |
+|  Dijagram obrazaca    | | | | | | |
+|  Sekvencijski dijagrami    | | | | | | |
+|  Opis ostalih zahtjeva    | | | | | | |
+|  Arhitektura i dizajn sustava    | | | | | | |
+|  Baza podataka    | | | | | | |
+|  Dijagram razreda    | | | | | | |
+|  Dijagram stanja    | | | | | | |
+|  Dijagram aktivnosti   | | | | | | |
+|  Dijagram komponenti    | | | | | | |
+|  Korištene tehnologije i alati   | | | | | | |
+|  Ispitivanje programskog rješenja   | | | | | | |
+|  Dijagram razmještaja   | | | | | | |
+|  Upute za puštanje u pogon   | | | | | | |
+|  Dnevnik sastajanja   | | | | | | |
+|  Zaključak i budući rad  | | | | | | |
+|  Popis literature   | | | | | | |
+|  Zaključak i budući rad   | | | | | | |
+|  Izrada prezentacije   | | | | | | |
+|  Učenje novih tehnologija   | | | | | | |
+|  Implementacija klijentske strane   | | | | | | |
+| Implementacije poslužiteljske strane | | | | | | |
+|  Postavljanje na server   | | | | | | |
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+
+
 
 
 # Dijagram pregleda promjena 
