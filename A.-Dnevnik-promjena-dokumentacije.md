@@ -11,13 +11,14 @@
 |  0.6.1    | Ispravak korištenih tehnologija u arhitekturi sustava                    |   Vasić      |   11.11.2025.         |
 |  0.6.2   | Dodatno uređen opis arhitekture                  |  Maslać     |   11.11.2025.         |
 |  0.7   | Napisan zapisnik prva tri sastanka                 |  Klarić    |   12.11.2025.         |
+|  0.8   | Uređena specifikacija zahtjeva sustava               |  Maslać    |   13.11. i 14.11.2025.         |
+|  0.9   | Dodani UML dijagrami stanja i aktivnosti                 |  Maslać |   12.1.2026.         |
+|  1.0   | Ispitivanje programskog rješenja               |  Vasić    |   12.1.2026.         |
+|  1.1   | Arhitektura komponenata i razmještaja                |  Maslać    |   13.1.2025.         
+|  1.2   | Tehnologije za implementaciju aplikacije               |  Klarić    |   16.1.2026.         |
+|  1.3   | Zaključak i budući rad               |  Klarić    |   16.1.2026.         |
+|  1.4   | Upute za puštanje u pogon               |  Vasić    |   19.1.2026.         |
+|  1.5   | Popis literature               |  Vasić    |   19.1.2026.         |
 
 
 
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
