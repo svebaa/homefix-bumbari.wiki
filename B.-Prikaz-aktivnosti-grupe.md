@@ -99,8 +99,11 @@ na stavku Contributors.
 <img width="1200" height="256" alt="gabrielaperkovic&#39;s Commits" src="https://github.com/user-attachments/assets/9095bb05-5cf8-4dcb-b98b-7c93536f733c" />
 <br>
 <img width="1200" height="256" alt="klaricsara&#39;s Commits" src="https://github.com/user-attachments/assets/8c8d89af-2c0f-4d9f-9a80-1a24037fbf5a" />
+<br>
 <img width="1200" height="256" alt="lmilisic&#39;s Commits" src="https://github.com/user-attachments/assets/cdfd6e43-a9d2-4710-a5ad-4b59bf6f0e3e" />
+<br>
 <img width="1200" height="256" alt="jk55976&#39;s Commits" src="https://github.com/user-attachments/assets/9a620bb2-0a6b-41ed-97cb-40e91eb25844" />
+<br>
 
 
 # Kjučni izazovi i rješenja
