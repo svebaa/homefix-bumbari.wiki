@@ -19,6 +19,8 @@
 |  1.3   | Zaključak i budući rad               |  Klarić    |   16.1.2026.         |
 |  1.4   | Upute za puštanje u pogon               |  Vasić    |   19.1.2026.         |
 |  1.5   | Popis literature               |  Vasić    |   19.1.2026.         |
+|  1.6   | Ažurirani  dijagrami obrazaca uporabe                   |   Maslać      |  21.1.2026.         |
+
 
 
 
