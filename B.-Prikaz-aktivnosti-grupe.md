@@ -1,6 +1,6 @@
 TO DO 
 
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 
 1. sastanak
 * Datum: 8. listopada 2025.
