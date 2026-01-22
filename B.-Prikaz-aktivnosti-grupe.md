@@ -1,4 +1,4 @@
-TO DO 
+
 
 # Dnevnik sastajanja
 
@@ -108,8 +108,6 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Tijekom izrade projekta susreli smo se s različitim tehničkim izazovima, poput rada s bazom podataka i povezivanja s vanjskim servisima, kao i kašnjenja u razvoju zbog neusklađenosti u raspodjeli zadataka te tehničkih problema prilikom integracije pojedinih funkcionalnosti. Te smo izazove riješili boljom organizacijom rada, redovitom komunikacijom unutar tima i dodatnim istraživanjem potrebnih tehnologija. Kroz projekt smo stekli praktična znanja iz web razvoja, upravljanja bazama podataka i timskog rada. Iz tih situacija naučili smo važnost dobrog planiranja, fleksibilnosti i timske suradnje, što je značajno doprinijelo učinkovitijem radu i kvalitetnijem konačnom rješenju. Projekt ima potencijal za daljnju nadogradnju dodavanjem novih funkcionalnosti i razvojem mobilne aplikacije, a kao rezultat razvijeno je učinkovito rješenje za prijavu i upravljanje kvarovima.
 
 
