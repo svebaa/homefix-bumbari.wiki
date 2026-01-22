@@ -1,6 +1,3 @@
-Kontinuirano osvježavanje
-Popisati sve reference i literaturu koja je pomogla pri ostvarivanju projekta.
-
 ## Opće reference o programskom inženjerstvu
 
 1. Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
